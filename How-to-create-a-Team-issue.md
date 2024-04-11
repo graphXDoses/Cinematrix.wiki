@@ -1,0 +1,1 @@
+Creating issues for any team's backlog is under the jurisdiction of all collaborators, as long as they do so only for their team!
