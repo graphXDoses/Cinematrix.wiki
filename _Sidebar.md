@@ -4,8 +4,11 @@
 ## Create issues (use cases)
 *  [\[SCRUM MASTERS\] How to create a Product Backlog issue][create_pb_issue]
 * [\[OTHER TEAMS\] How to create a team issue][team_issue]
+## Maven Project Setup
+* [Maven project test][maven]
 
 [home]: https://github.com/graphXDoses/Cinematrix/wiki/Home
 [product_backlog]: https://github.com/graphXDoses/Cinematrix/wiki/What-is-Product-Backlog
 [create_pb_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Product-Backlog-issue
 [team_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Team-issue
+[maven]: https://github.com/graphXDoses/Cinematrix/wiki/Test
