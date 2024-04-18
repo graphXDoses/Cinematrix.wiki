@@ -2,7 +2,7 @@ Maven is a great tool at handling dependencies and libraries for us. It will aut
 
 # Visiting the repository
 
-Maven supports thousands of dependecies and libraries. As an example I will add the JUnit dependency to my project.After visiting the [Maven repository](https://mvnrepository.com/) and being greeting to the homepage, we can use the search bar and type "junit". 
+Maven supports thousands of dependecies and libraries. As an example I will add the JUnit dependency to my project. After visiting the [Maven repository](https://mvnrepository.com/) and being greeted to the homepage, we can use the search bar and type "junit". 
 
 ![maven search results](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/maven_repo.png)
 
