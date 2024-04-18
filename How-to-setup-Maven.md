@@ -78,7 +78,7 @@ Click "Add".
 
 ![jre setup](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/jre_setup.png) 
 
-Click "Standard VM".
+Click "Standard VM" and then "Next".
 
 ![jre directory](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/jre_directory.png)
 
@@ -86,5 +86,7 @@ Click "Directory" and navigate to the place where you downloaded JDK 22 in the '
 Once we do this, select the new jdk that you just added to be used when building Java projects.
 
 ![jre changed](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/jre_changed.png)
+
+Click "Apply and Close" and the last warning should now disappear.
 
 
