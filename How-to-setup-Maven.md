@@ -67,7 +67,7 @@ The second warning will be fairly simple to fix as well. We will need to modify 
 ``` 
 <br>
 
-For this change to take effect we **will** need to reload the project. You ccan do that following the steps mentioned above.
+For this change to take effect we **will** need to reload the project. You can do that following the steps mentioned above.
 
 One last warning to go. For this one we will need to make some changes to Eclipse. Navigate to the following screen with Window>Preferences>Java>Installed JREs
 We should see this image:
@@ -83,10 +83,12 @@ Click "Standard VM" and then "Next".
 ![jre directory](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/jre_directory.png)
 
 Click "Directory" and navigate to the place where you downloaded JDK 22 in the 'Prerequisites' step and select the "jdk-22" folder.
-Once we do this, select the new jdk that you just added to be used when building Java projects.
+Once we do this, select the new jdk that you just added, in order for it to be used when building Java projects.
 
 ![jre changed](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/jre_changed.png)
 
 Click "Apply and Close" and the last warning should now disappear.
+
+To learn how to add dependencies to Maven, you can visit the corresponding wiki page that's located in the sidebar!
 
 
