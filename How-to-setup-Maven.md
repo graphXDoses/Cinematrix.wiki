@@ -13,9 +13,10 @@ If a user wants to develop applications on Java they would normally want to down
 *Note: It is recommended that you remember the location where you install the JDK since we will need to use it later on*.
 
 # 2. Creating a project
-Creating a Maven project is fairly simple. For starters, we want to open Eclipse and look in the top left corner. We will encounter these prompts:
+Creating a Maven project is fairly simple. For starters, we want to open Eclipse and look in the top left corner. We will encounter these prompts: <br>
 ![eclipse project prompts](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/eclipse_new_project.png) <br>
 *Note: if you don't see these prompts, you can also go to File>New>Maven Project*.
+
 We want to click "Create a Maven Project". We will then be greeted by this window:
 ![eclipse maven greeting](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/new_maven_project.png)
 After clicking on "Create a simple project", click "Next" on the bottom right.
