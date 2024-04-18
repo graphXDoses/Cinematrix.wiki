@@ -39,18 +39,19 @@ Let's take these warnings one by one.
 The first warning requires us to add configuration to the "pom" file that was mentioned before. You should add the following to your "pom.xml" file: <br>
 ```c
 <build>
-	<plugins>
-		<plugin>
-			<artifactId>maven-compiler-plugin</artifactId>
-			<version>3.11.0</version>
-			<configuration>
-				<source>22.0.1</source>
-				<target>22.0.1</target>
-			</configuration>
-		</plugin>
-	</plugins>
+ <plugins>
+  <plugin>
+   <artifactId>maven-compiler-plugin</artifactId>
+	<version>3.11.0</version>
+	<configuration>
+	 <source>22.0.1</source>
+	 <target>22.0.1</target>
+	</configuration>
+  </plugin>
+ </plugins>
 </build>
 ``` 
 <br>
 Here is also an image of the changes: <br>
-![pom config1](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/pom_config1.png) <br>
+
+![pom config](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/pom_config1.png)
