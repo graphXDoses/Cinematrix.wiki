@@ -11,4 +11,4 @@
 [product_backlog]: https://github.com/graphXDoses/Cinematrix/wiki/What-is-Product-Backlog
 [create_pb_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Product-Backlog-issue
 [team_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Team-issue
-[maven]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-setup-Maven
+[maven]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-setup-Maven.md
