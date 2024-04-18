@@ -16,11 +16,12 @@ If a user wants to develop applications on Java they would normally want to down
 Creating a Maven project is fairly simple. For starters, we want to open Eclipse and look in the top left corner. We will encounter these prompts: <br>
 ![eclipse project prompts](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/eclipse_new_project.png) <br>
 *Note: if you don't see these prompts, you can also go to File>New>Maven Project*.
-We want to click "Create a Maven Project". We will then be greeted by this window:
-![eclipse maven greeting](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/new_maven_project.png)
+
+We want to click "Create a Maven Project". We will then be greeted by this window: <br>
+![eclipse maven greeting](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/new_maven_project.png) <br>
 After clicking on "Create a simple project", click "Next" on the bottom right.
-The next window that will appear, looks like this:
-![eclipse maven project info](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/project_info.png)
+The next window that will appear, looks like this: <br>
+![eclipse maven project info](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/project_info.png) <br>
 We will fill in the "Group Id" field with "texnologia.logismikou" and the "Artifact Id" with "Cinematrix". The Artifact Id basically corresponds to the name of our project. Once we are done we will click "Finish".
 
 Eclipse will then generate our project, which we can find in the left sidebar of the IDE.
