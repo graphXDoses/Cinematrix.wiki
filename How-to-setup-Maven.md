@@ -39,19 +39,52 @@ Let's take these warnings one by one.
 The first warning requires us to add configuration to the "pom" file that was mentioned before. You should add the following to your "pom.xml" file: <br>
 ```c
 <build>
- <plugins>
-  <plugin>
-   <artifactId>maven-compiler-plugin</artifactId>
-	<version>3.11.0</version>
-	<configuration>
-	 <source>22.0.1</source>
-	 <target>22.0.1</target>
-	</configuration>
-  </plugin>
- </plugins>
+    <plugins>
+        <plugin>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>3.11.0</version>
+            <configuration>
+	            <source>22.0.1</source>
+	            <target>22.0.1</target>
+	        </configuration>
+        </plugin>
+    </plugins>
 </build>
 ``` 
 <br>
-Here is also an image of the changes: <br>
+Here is also an image of the changes:
 
-![pom config](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/pom_config1.png)
+![pom config](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/pom_config1.png) <br>
+Inside the "source" and "target" tags we will need to input our Java version. If you followed the steps on the 'Prerequisites' category, you most likely have the latest version of Java downloaded, which is "22.0.1". To find out if you have the same version installed, you can head over to cmd and type `java --version`.
+
+Once you change the xml file, save your file. Eclipse should reload your project and you should see that the warning goes away. If Eclipse won't reload the project for you though, you can do it by hitting right click on the project root (Cinematrix in this example) > Maven > Update Project.
+
+The second warning will be fairly simple to fix as well. We will need to modify the xml file again. This time add this after our "build" tag. 
+```c
+<properties>
+	<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+</properties>
+``` 
+<br>
+
+For this change to take effect we **will** need to reload the project. You ccan do that following the steps mentioned above.
+
+One last warning to go. For this one we will need to make some changes to Eclipse. Navigate to the following screen with Window>Preferences>Java>Installed JREs
+We should see this image:
+
+![jres](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/jres.png) <br>
+
+Click "Add".
+
+![jre setup](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/jre_setup.png) 
+
+Click "Standard VM".
+
+![jre directory](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/jre_directory.png)
+
+Click "Directory" and navigate to the place where you downloaded JDK 22 in the 'Prerequisites' step and select the "jdk-22" folder.
+Once we do this, select the new jdk that you just added to be used when building Java projects.
+
+![jre changed](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/jre_changed.png)
+
+
