@@ -3,7 +3,9 @@
 * [What is Product Backlog][product_backlog]
 ## Create issues (use cases)
 *  [\[SCRUM MASTERS\] How to create a Product Backlog issue][create_pb_issue]
-* [\[OTHER TEAMS\] How to create a team issue][team_issue]
+*  [\[OTHER TEAMS\] How to create a team issue][team_issue]
+## Resolving Issues
+*  [Issue Resolution Example][issue_resolution]
 ## Maven Project Setup
 * [How to set-up Maven in your Eclipse IDE][maven_setup]
 * [Adding Dependencies to a Maven project][maven_dep]
@@ -12,5 +14,6 @@
 [product_backlog]: https://github.com/graphXDoses/Cinematrix/wiki/What-is-Product-Backlog
 [create_pb_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Product-Backlog-issue
 [team_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Team-issue
+[issue_resolution]: https://github.com/graphXDoses/Cinematrix/wiki/Issue-Resolution-Example
 [maven_setup]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-setup-Maven
 [maven_dep]: https://github.com/graphXDoses/Cinematrix/wiki/Adding-dependencies-to-Maven
