@@ -36,7 +36,10 @@ The warnings should be these three: <br>
 ![pom errors](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/pom_errors.png)<br>
 Let's take these warnings one by one. 
 
-The first warning requires us to add configuration to the "pom" file that was mentioned before. You should add the following to your "pom.xml" file: <br>
+1. The first warning requires us to add configuration to the "pom" file that was mentioned before. You should add the following to your "pom.xml" file: <br>
+
+***Note** : Since forcing the developer to make changes to their IDE isn't the ideal solution we decided to not specify the Java version. As a result Maven will run on a lot of different Java versions including Eclipse's default JRE, meaning that you can skip this step entirely if you feel like it. However the use of an up-to-date version is still recommended for compatibility reasons. If you want to use such a version follow the steps that resolve the 3rd issue*
+
 ```c
 <build>
     <plugins>
@@ -59,7 +62,7 @@ Inside the "source" and "target" tags we will need to input our Java version. If
 
 Once you change the xml file, save your file. Eclipse should reload your project and you should see that the warning goes away. If Eclipse won't reload the project for you though, you can do it by hitting right click on the project root (Cinematrix in this example) > Maven > Update Project.
 
-The second warning will be fairly simple to fix as well. We will need to modify the xml file again. This time add this after our "build" tag. 
+2. The second warning will be fairly simple to fix as well. We will need to modify the xml file again. This time add this after our "build" tag. 
 ```c
 <properties>
 	<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -69,7 +72,7 @@ The second warning will be fairly simple to fix as well. We will need to modify 
 
 For this change to take effect we **will** need to reload the project. You can do that following the steps mentioned above.
 
-One last warning to go. For this one we will need to make some changes to Eclipse. Navigate to the following screen with Window>Preferences>Java>Installed JREs
+3. One last warning to go. For this one we will need to make some changes to Eclipse. Navigate to the following screen with Window>Preferences>Java>Installed JREs
 We should see this image:
 
 ![jres](https://github.com/graphXDoses/Cinematrix/blob/master/docs/help/maven_setup/jres.png) <br>
