@@ -38,7 +38,7 @@ Let's take these warnings one by one.
 
 1. The first warning requires us to add configuration to the "pom" file that was mentioned before. You should add the following to your "pom.xml" file: <br>
 
-***Note** : Since forcing the developer to make changes to their IDE isn't the ideal solution we decided to not specify the Java version. As a result Maven will run on a lot of different Java versions including Eclipse's default JRE, meaning that you can skip this step entirely if you feel like it. However the use of an up-to-date version is still recommended for compatibility reasons. If you want to use such a version follow the steps that resolve the 3rd issue*
+***Note** : Since forcing the developer to make changes to their IDE isn't the ideal solution we decided to not specify the Java version. As a result Maven will run on a lot of different Java versions including Eclipse's default JRE, meaning that you **should** skip this step entirely if you feel like it. However the use of an up-to-date version is still recommended for compatibility reasons. If you want to use such a version follow the steps that resolve the 3rd issue*
 
 ```c
 <build>
