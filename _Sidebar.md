@@ -3,8 +3,8 @@
 * [What is Product Backlog][product_backlog]
 ## Local Repository
 * [Get the repository localy][get-localy]
-* [Update local repository][update-local-repo]
 * [Switch between branches][branch-switching]
+* [Update local repository][update-local-repo]
 * [Delete local branches][delete-branches]
 ## Create issues (use cases)
 *  [\[SCRUM MASTERS\] How to create a Product Backlog issue][create_pb_issue]
@@ -19,8 +19,8 @@
 [product_backlog]: https://github.com/graphXDoses/Cinematrix/wiki/What-is-Product-Backlog
 [get-localy]: https://github.com/graphXDoses/Cinematrix/wiki/Get-the-repository-localy
 [update-local-repo]: https://github.com/graphXDoses/Cinematrix/wiki/Update-local-repo
-[branch-switching]: https://github.com/graphXDoses/Cinematrix/wiki/
-[delete-branches]: https://github.com/graphXDoses/Cinematrix/wiki/
+[branch-switching]: https://github.com/graphXDoses/Cinematrix/wiki/Branch-switching
+[delete-branches]: https://github.com/graphXDoses/Cinematrix/wiki/Delete-branches
 [create_pb_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Product-Backlog-issue
 [team_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Team-issue
 [issue_resolution]: https://github.com/graphXDoses/Cinematrix/wiki/Issue-Resolution-Example

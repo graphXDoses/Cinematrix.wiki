@@ -12,3 +12,5 @@ This is where upadating the local repository manually comes into play.
 git fetch origin --prune
 git pull --all
 ```
+
+You should now be up-to-date with the remote repository and you can procede with your changes.
