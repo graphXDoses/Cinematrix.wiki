@@ -1,6 +1,8 @@
 # Collaborator's Handbook
 * [Home][home]
 * [What is Product Backlog][product_backlog]
+## Basic Steps
+* [Get the repository locally][get-locally]
 ## Create issues (use cases)
 *  [\[SCRUM MASTERS\] How to create a Product Backlog issue][create_pb_issue]
 *  [\[OTHER TEAMS\] How to create a team issue][team_issue]
@@ -12,6 +14,7 @@
 
 [home]: https://github.com/graphXDoses/Cinematrix/wiki/Home
 [product_backlog]: https://github.com/graphXDoses/Cinematrix/wiki/What-is-Product-Backlog
+[get-locally]: https://github.com/graphXDoses/Cinematrix/wiki/
 [create_pb_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Product-Backlog-issue
 [team_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Team-issue
 [issue_resolution]: https://github.com/graphXDoses/Cinematrix/wiki/Issue-Resolution-Example
