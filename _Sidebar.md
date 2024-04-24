@@ -2,7 +2,7 @@
 * [Home][home]
 * [What is Product Backlog][product_backlog]
 ## Basic Steps
-* [Get the repository locally][get-locally]
+* [Get the repository localy][get-localy]
 ## Create issues (use cases)
 *  [\[SCRUM MASTERS\] How to create a Product Backlog issue][create_pb_issue]
 *  [\[OTHER TEAMS\] How to create a team issue][team_issue]
@@ -14,7 +14,7 @@
 
 [home]: https://github.com/graphXDoses/Cinematrix/wiki/Home
 [product_backlog]: https://github.com/graphXDoses/Cinematrix/wiki/What-is-Product-Backlog
-[get-locally]: https://github.com/graphXDoses/Cinematrix/wiki/Get-the-repository-locally
+[get-localy]: https://github.com/graphXDoses/Cinematrix/wiki/Get-the-repository-localy
 [create_pb_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Product-Backlog-issue
 [team_issue]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-create-a-Team-issue
 [issue_resolution]: https://github.com/graphXDoses/Cinematrix/wiki/Issue-Resolution-Example
