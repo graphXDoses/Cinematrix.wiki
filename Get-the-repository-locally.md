@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> You have to have installed the [Git tool]() on your machine.
+> You have to have installed the [Git tool](https://git-scm.com/downloads) on your machine.
 
 Cloning the repository from github effectivelly installs it on your machine. This is done so that you can make changes localy.
 
