@@ -11,7 +11,12 @@
 *  [\[OTHER TEAMS\] How to create a team issue][team_issue]
 ## Resolving Issues
 *  [Issue Resolution Example][issue_resolution]
-## Maven Project Setup
+## Using Markdown
+*  [UseCase Description Example][ucd-example]
+
+---
+
+## [!EXTRA!] Maven Project Setup
 * [How to set-up Maven in your Eclipse IDE][maven_setup]
 * [Adding Dependencies to a Maven project][maven_dep]
 
@@ -26,3 +31,4 @@
 [issue_resolution]: https://github.com/graphXDoses/Cinematrix/wiki/Issue-Resolution-Example
 [maven_setup]: https://github.com/graphXDoses/Cinematrix/wiki/How-to-setup-Maven
 [maven_dep]: https://github.com/graphXDoses/Cinematrix/wiki/Adding-dependencies-to-Maven
+[ucd-example]: https://github.com/graphXDoses/Cinematrix/wiki/UseCase-Description-Example
